@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#E3F2FD"/>
+  
+  <!-- Prayer mat -->
+  <rect x="30" y="150" width="140" height="20" rx="3" fill="#4CAF50"/>
+  <rect x="35" y="153" width="130" height="14" fill="#81C784"/>
+  
+  <!-- Person in sujud (prostration) -->
+  <!-- Body horizontal -->
+  <ellipse cx="100" cy="130" rx="45" ry="20" fill="#8D6E63"/>
+  
+  <!-- Head on ground -->
+  <circle cx="50" cy="145" r="18" fill="#FFCC80"/>
+  
+  <!-- Prayer cap -->
+  <ellipse cx="45" cy="135" rx="15" ry="10" fill="#2196F3"/>
+  
+  <!-- Arms extended forward -->
+  <rect x="25" y="140" width="40" height="10" rx="5" fill="#FFCC80"/>
+  <ellipse cx="25" cy="145" rx="8" ry="6" fill="#FFCC80"/>
+  
+  <!-- Back legs raised -->
+  <rect x="130" y="105" width="15" height="40" rx="7" transform="rotate(30, 137, 125)" fill="#3F51B5"/>
+  <rect x="145" y="110" width="15" height="40" rx="7" transform="rotate(30, 152, 130)" fill="#3F51B5"/>
+  
+  <!-- Feet -->
+  <ellipse cx="155" cy="100" rx="10" ry="8" fill="#5D4037" transform="rotate(30, 155, 100)"/>
+  <ellipse cx="170" cy="105" rx="10" ry="8" fill="#5D4037" transform="rotate(30, 170, 105)"/>
+  
+  <!-- Label -->
+  <text x="100" y="25" text-anchor="middle" font-family="Quicksand, Arial" font-size="16" font-weight="bold" fill="#1565C0">SUJUD</text>
+</svg>

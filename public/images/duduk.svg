@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#FFF3E0"/>
+  
+  <!-- Prayer mat -->
+  <rect x="40" y="160" width="120" height="20" rx="3" fill="#4CAF50"/>
+  <rect x="45" y="163" width="110" height="14" fill="#81C784"/>
+  
+  <!-- Person sitting (tasyahud) -->
+  <!-- Lower body sitting -->
+  <ellipse cx="100" cy="145" rx="35" ry="18" fill="#3F51B5"/>
+  
+  <!-- Torso -->
+  <rect x="80" y="90" width="40" height="55" rx="10" fill="#8D6E63"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="65" r="25" fill="#FFCC80"/>
+  
+  <!-- Prayer cap -->
+  <ellipse cx="100" cy="50" rx="22" ry="14" fill="#FF9800"/>
+  <rect x="78" y="48" width="44" height="14" fill="#FF9800"/>
+  
+  <!-- Face features -->
+  <circle cx="90" cy="62" r="3" fill="#5D4037"/>
+  <circle cx="110" cy="62" r="3" fill="#5D4037"/>
+  <path d="M 95 72 Q 100 77 105 72" stroke="#5D4037" stroke-width="2" fill="none"/>
+  
+  <!-- Left arm with pointing finger (tasyahud) -->
+  <rect x="55" y="100" width="30" height="10" rx="5" fill="#FFCC80"/>
+  <circle cx="55" cy="105" r="6" fill="#FFCC80"/>
+  
+  <!-- Right arm with pointing finger -->
+  <rect x="115" y="100" width="35" height="10" rx="5" fill="#FFCC80"/>
+  <ellipse cx="155" cy="103" rx="8" ry="5" fill="#FFCC80"/>
+  <rect x="155" y="98" width="15" height="5" rx="2" fill="#FFCC80"/>
+  
+  <!-- Feet visible -->
+  <ellipse cx="75" cy="162" rx="12" ry="6" fill="#5D4037"/>
+  <ellipse cx="125" cy="162" rx="12" ry="6" fill="#5D4037"/>
+  
+  <!-- Label -->
+  <text x="100" y="20" text-anchor="middle" font-family="Quicksand, Arial" font-size="14" font-weight="bold" fill="#E65100">DUDUK TASYAHUD</text>
+</svg>

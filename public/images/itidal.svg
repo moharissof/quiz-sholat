@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#E8F5E9"/>
+  
+  <!-- Prayer mat -->
+  <rect x="50" y="175" width="100" height="15" rx="3" fill="#4CAF50"/>
+  <rect x="55" y="178" width="90" height="9" fill="#81C784"/>
+  
+  <!-- Person standing straight (i'tidal position) -->
+  <!-- Legs -->
+  <rect x="80" y="125" width="15" height="55" rx="7" fill="#3F51B5"/>
+  <rect x="105" y="125" width="15" height="55" rx="7" fill="#3F51B5"/>
+  
+  <!-- Feet -->
+  <ellipse cx="87" cy="178" rx="12" ry="6" fill="#5D4037"/>
+  <ellipse cx="112" cy="178" rx="12" ry="6" fill="#5D4037"/>
+  
+  <!-- Body -->
+  <rect x="75" y="70" width="50" height="60" rx="15" fill="#8D6E63"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="45" r="28" fill="#FFCC80"/>
+  
+  <!-- Prayer cap -->
+  <ellipse cx="100" cy="27" rx="25" ry="15" fill="#4CAF50"/>
+  <rect x="75" y="25" width="50" height="15" fill="#4CAF50"/>
+  
+  <!-- Face features -->
+  <circle cx="88" cy="43" r="3" fill="#5D4037"/>
+  <circle cx="112" cy="43" r="3" fill="#5D4037"/>
+  <path d="M 93 55 Q 100 61 107 55" stroke="#5D4037" stroke-width="2" fill="none"/>
+  
+  <!-- Arms at sides (i'tidal position - hands at sides) -->
+  <!-- Left arm -->
+  <rect x="55" y="75" width="22" height="12" rx="6" fill="#FFCC80"/>
+  <rect x="50" y="85" width="12" height="35" rx="6" fill="#FFCC80"/>
+  <ellipse cx="56" cy="122" rx="8" ry="6" fill="#FFCC80"/>
+  
+  <!-- Right arm -->
+  <rect x="123" y="75" width="22" height="12" rx="6" fill="#FFCC80"/>
+  <rect x="138" y="85" width="12" height="35" rx="6" fill="#FFCC80"/>
+  <ellipse cx="144" cy="122" rx="8" ry="6" fill="#FFCC80"/>
+  
+  <!-- Label -->
+  <text x="100" y="195" text-anchor="middle" font-family="Quicksand, Arial" font-size="14" font-weight="bold" fill="#2E7D32">I'TIDAL</text>
+</svg>

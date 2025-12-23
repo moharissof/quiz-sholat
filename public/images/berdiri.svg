@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#FCE4EC"/>
+  
+  <!-- Prayer mat -->
+  <rect x="50" y="175" width="100" height="15" rx="3" fill="#4CAF50"/>
+  <rect x="55" y="178" width="90" height="9" fill="#81C784"/>
+  
+  <!-- Person standing with raised hands (takbiratul ihram) -->
+  <!-- Legs -->
+  <rect x="80" y="130" width="15" height="50" rx="7" fill="#3F51B5"/>
+  <rect x="105" y="130" width="15" height="50" rx="7" fill="#3F51B5"/>
+  
+  <!-- Feet -->
+  <ellipse cx="87" cy="178" rx="12" ry="6" fill="#5D4037"/>
+  <ellipse cx="112" cy="178" rx="12" ry="6" fill="#5D4037"/>
+  
+  <!-- Body -->
+  <rect x="75" y="75" width="50" height="60" rx="15" fill="#8D6E63"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="50" r="28" fill="#FFCC80"/>
+  
+  <!-- Prayer cap -->
+  <ellipse cx="100" cy="32" rx="25" ry="15" fill="#9C27B0"/>
+  <rect x="75" y="30" width="50" height="15" fill="#9C27B0"/>
+  
+  <!-- Face features -->
+  <circle cx="88" cy="48" r="3" fill="#5D4037"/>
+  <circle cx="112" cy="48" r="3" fill="#5D4037"/>
+  <path d="M 93 60 Q 100 66 107 60" stroke="#5D4037" stroke-width="2" fill="none"/>
+  
+  <!-- Raised hands (takbir position) -->
+  <!-- Left arm raised -->
+  <rect x="45" y="55" width="30" height="12" rx="6" fill="#FFCC80" transform="rotate(-45, 60, 61)"/>
+  <ellipse cx="40" cy="40" rx="10" ry="12" fill="#FFCC80"/>
+  <!-- Fingers -->
+  <rect x="35" y="28" width="4" height="12" rx="2" fill="#FFCC80"/>
+  <rect x="40" y="26" width="4" height="14" rx="2" fill="#FFCC80"/>
+  <rect x="45" y="28" width="4" height="12" rx="2" fill="#FFCC80"/>
+  
+  <!-- Right arm raised -->
+  <rect x="125" y="55" width="30" height="12" rx="6" fill="#FFCC80" transform="rotate(45, 140, 61)"/>
+  <ellipse cx="160" cy="40" rx="10" ry="12" fill="#FFCC80"/>
+  <!-- Fingers -->
+  <rect x="155" y="28" width="4" height="12" rx="2" fill="#FFCC80"/>
+  <rect x="160" y="26" width="4" height="14" rx="2" fill="#FFCC80"/>
+  <rect x="165" y="28" width="4" height="12" rx="2" fill="#FFCC80"/>
+  
+  <!-- Label -->
+  <text x="100" y="20" text-anchor="middle" font-family="Quicksand, Arial" font-size="12" font-weight="bold" fill="#7B1FA2">TAKBIRATUL IHRAM</text>
+</svg>

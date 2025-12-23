@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#E8F5E9"/>
+  
+  <!-- Person doing ruku (bowing) -->
+  <!-- Body bent at waist -->
+  <ellipse cx="100" cy="95" rx="35" ry="25" fill="#8D6E63"/>
+  
+  <!-- Head -->
+  <circle cx="145" cy="85" r="22" fill="#FFCC80"/>
+  
+  <!-- Prayer cap -->
+  <ellipse cx="145" cy="75" rx="20" ry="12" fill="#4CAF50"/>
+  <rect x="125" y="73" width="40" height="12" fill="#4CAF50"/>
+  
+  <!-- Arms pointing to knees -->
+  <rect x="70" y="110" width="60" height="12" rx="6" fill="#FFCC80"/>
+  
+  <!-- Legs -->
+  <rect x="75" y="115" width="15" height="55" rx="7" fill="#3F51B5"/>
+  <rect x="110" y="115" width="15" height="55" rx="7" fill="#3F51B5"/>
+  
+  <!-- Feet -->
+  <ellipse cx="82" cy="175" rx="12" ry="8" fill="#5D4037"/>
+  <ellipse cx="117" cy="175" rx="12" ry="8" fill="#5D4037"/>
+  
+  <!-- Prayer mat -->
+  <rect x="50" y="175" width="100" height="15" rx="3" fill="#4CAF50"/>
+  <rect x="55" y="178" width="90" height="9" fill="#81C784"/>
+  
+  <!-- Label -->
+  <text x="100" y="25" text-anchor="middle" font-family="Quicksand, Arial" font-size="16" font-weight="bold" fill="#2E7D32">RUKU</text>
+</svg>
